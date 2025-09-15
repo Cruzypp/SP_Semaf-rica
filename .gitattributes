@@ -1,2 +1,4 @@
+proyecto_unity.zip filter=lfs diff=lfs merge=lfs -text
+paquete.unitypackage filter=lfs diff=lfs merge=lfs -text
 *.unitypackage filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
